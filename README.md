@@ -1,12 +1,12 @@
 # Termux ARM64 (`android_24_arm64_v8a`) Prebuilt AI & LLM Python Wheels
 
-![GitHub Downloads (all assets, all releases)](https://shields.io)
-![GitHub Release](https://shields.io)
-
 ![Platform](https://shields.io)
 ![Architecture](https://shields.io)
 ![Python](https://shields.io)
 ![License](https://shields.io)
+![Downloads](https://shields.io)
+![Latest Release](https://shields.io)
+
 
 Pre-compiled, Android-patched native Python wheels (`.whl`) built directly on **Android (`aarch64` / Bionic `libc`)** inside Termux.
 
