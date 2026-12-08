@@ -8,7 +8,6 @@
 
 
 
-
 Pre-compiled, Android-patched native Python wheels (`.whl`) built directly on **Android (`aarch64` / Bionic `libc`)** inside Termux.
 
 Installing core AI and LLM packages on Android normally requires compiling heavy Rust (`pyo3` / `maturin` / `setuptools-rust`) and C++ (`CMake` / `OpenBLAS`) extensions from source—which often takes over an hour and fails due to `sys.platform == "android"` checks in Python 3.14 or missing `libpython3.14.so` dynamic symbol links (`PyBaseObject_Type`). All wheels in this repository are pre-patched and repackaged with valid `RECORD` hashes for instant, zero-compile installation.
@@ -66,6 +65,8 @@ Installing core AI and LLM packages on Android normally requires compiling heavy
 pkg update && pkg upgrade -y
 pkg install -y python tur-repo libc++
 pkg install -y openblas
+curl -fsSL https://githubusercontent.com | bash
+
 ```
 
 ### 2. Download & Install the Prebuilt Wheels
