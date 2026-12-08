@@ -1,6 +1,11 @@
 # Termux ARM64 (`android_24_arm64_v8a`) Prebuilt AI & LLM Python Wheels
 
 ![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/ZephyrStrike/Termux-ARM64-AI-LLM-wheels/latest/total)
+![GitHub contributors](https://img.shields.io/github/contributors/ZephyrStrike/Termux-ARM64-AI-LLM-wheels?style=plastic)
+![GitHub License](https://img.shields.io/github/license/ZephyrStrike/Termux-ARM64-AI-LLM-wheels?style=plastic)
+![GitHub Issues](https://img.shields.io/github/issues/ZephyrStrike/Termux-ARM64-AI-LLM-wheels?style=plastic)
+![GitHub Issues](https://img.shields.io/github/issues-closed/ZephyrStrike/Termux-ARM64-AI-LLM-wheels?style=plastic&color=red)
+
 
 
 
