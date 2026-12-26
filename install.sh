@@ -1,15 +1,7 @@
-#!/data/data/com.termux/files/usr/bin/bash
+#!/usr/bin/env bash
 set -e
-
-REPO="ZephyrStrike/Termux-ARM64-AI-LLM-wheels"
-WHEEL_DIR="$(mktemp -d)"
-trap 'rm -rf "$WHEEL_DIR"' EXIT
-
-# Fetch latest release .whl assets via GitHub API and install
-WHEEL_URLS=$(curl -fsSL "https://github.com" \
-    | python -c 'import sys, json; print("\n".join(a["browser_download_url"] for a in json.load(sys.stdin).get("assets", []) if a["name"].endswith(".whl")))')
-
-cd "$WHEEL_DIR"
-for url in $WHEEL_URLS; do curl -fLO "$url"; done
-
-pip install --no-deps "$WHEEL_DIR"/*.whl
+pkg update -y && pkg install -y python tur-repo libc++ libyaml python-numpy curl jq && pkg install -y openblas
+mkdir -p ~/termux_ai_wheels && cd ~/termux_ai_wheels
+API="https://github.com"
+curl -sL "$API" | jq -r '.assets[].browser_download_url' | grep '\.whl$' | xargs -n 1 curl -LO
+pip install --no-deps --find-links=. *.whl && pip install typing-extensions diskcache jinja2 markupsafe annotated-types typing-inspection requests filelock packaging tqdm fsspec
